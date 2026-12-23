@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Quiz 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎄 Christmas Quiz 🎅</h1>
+        <p class="subtitle">Test Your Christmas Knowledge!</p>
+
+        <div id="quiz">
+            <div class="quiz-header">
+                <span id="question-number">Question 1</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <h2 id="question">Loading question...</h2>
+
+            <div id="options"></div>
+
+            <div class="buttons">
+                <button id="prev-btn" onclick="previousQuestion()">
+                    Previous
+                </button>
+
+                <button id="next-btn" onclick="nextQuestion()">
+                    Next
+                </button>
+            </div>
+        </div>
+
+        <div id="result" style="display:none;">
+            <h2>🎉 Quiz Completed!</h2>
+            <h1 id="final-score"></h1>
+            <p id="message"></p>
+            <button onclick="restartQuiz()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
